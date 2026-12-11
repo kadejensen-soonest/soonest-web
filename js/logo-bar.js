@@ -12,8 +12,8 @@
 */
 (function () {
   var LOGOS = [
-    { src: '/uep-logo.png', name: 'Utah Emergency Physicians' },
     { src: '/myER-logo.png', name: 'My Emergency Room 24/7' },
+    { src: '/uep-logo.png', name: 'Utah Emergency Physicians' },
     { src: '/houseofhearing-logo.png', name: 'House of Hearing' },
     { src: '/uofuhealth-logo.svg', name: 'University of Utah Health' },
     { src: '/purepediatrics-logo.webp', name: 'Pure Pediatrics' },
@@ -21,7 +21,7 @@
     { src: '/forest-hills-logo.png', name: 'Forest Hills Pediatric Associates' },
     { src: '/pns-logo.webp', name: 'Pediatric & Neonatal Specialists', height: 48 },
     { src: '/healthfront-logo.png', name: 'HealthFront Emergency Physicians' },
-    { src: '/retinalconsultants-logo.png', name: 'Retinal Consultants Medical Group', height: 72 }
+    { src: '/retinalconsultants-logo.svg', name: 'Retinal Consultants Medical Group' }
   ];
 
   // The track scrolls by -50% of its width, so it holds two identical halves.
