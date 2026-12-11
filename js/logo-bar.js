@@ -19,7 +19,9 @@
     { src: '/forest-hills-logo.png', name: 'Forest Hills Pediatric Associates' },
     { src: '/pns-logo.webp', name: 'Pediatric & Neonatal Specialists', height: 48 },
     { src: '/healthfront-logo.png', name: 'HealthFront Emergency Physicians' },
-    { src: '/myER-logo.png', name: 'My Emergency Room 24/7' }
+    { src: '/myER-logo.png', name: 'My Emergency Room 24/7' },
+    { src: '/myurgentcareclinic-logo.png', name: 'My Urgent Care Clinic' },
+    { src: '/retinalconsultants-logo.png', name: 'Retinal Consultants Medical Group' }
   ];
 
   // The track scrolls by -50% of its width, so it holds two identical halves.
